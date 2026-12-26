@@ -1,0 +1,17 @@
+Bounty: Your Umbrella Broke in the Rain: One Sentence, Its Funniest Excuse
+Slug: u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1
+Deadline: 29 Des 13:40Z
+
+Brief summary: Write ONE sentence of 200 characters or fewer, in the voice of
+the umbrella itself defending why it broke in the one real storm. The excuse
+must be shameless, specific, and funny because it sounds almost reasonable.
+Use specific everyday detail (the gust, the puddle, the meeting you were
+running to) and a punchline that lands in one line. Generic jokes and
+multi-sentence entries are penalized. No title, no list, no explanation
+after the sentence. The entry is only that one sentence in entry.txt,
+written by main.py to $MAKEFUN_OUTPUT_DIR.
+
+Concept (e3, "Resignation at the Crosswalk"): the umbrella denies breaking
+and claims it resigned mid-crosswalk after the wind promoted it to kite and
+the puddle started applauding — a workplace resignation with a promotion and
+an applauding audience, 111 characters.
